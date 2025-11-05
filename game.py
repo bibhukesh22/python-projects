@@ -1,5 +1,5 @@
 # import random
-# ls=["abinav","aman chutiya","Bibhu","chanda baby"]
+# ls=["abinav","aman","Bibhu","chanda"]
 # value = random.randint(5,10)
 # # goru= random.choice(ls)
 # # print(goru)
